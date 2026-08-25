@@ -1,0 +1,19 @@
+# Private Make.com exports
+*.private.blueprint.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials.json
+secrets.json
+service-account.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Windows
+Thumbs.db
